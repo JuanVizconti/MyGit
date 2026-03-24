@@ -1,0 +1,46 @@
+/* Selector por etiqueta */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Selector por etiqueta */
+h1 {
+    color: #333;
+}
+
+/* Selector por etiqueta */
+p {
+    color: #666;
+    font-size: 18px;
+}
+
+/* Selector por ID */
+#texto {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #007BFF;
+}
+
+/* Selector por etiqueta (botón) */
+button {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Pseudo-clase hover */
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Pseudo-clase active */
+button:active {
+    transform: scale(0.95);
+}
